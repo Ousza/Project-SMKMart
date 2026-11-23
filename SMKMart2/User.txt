@@ -1,0 +1,3 @@
+﻿admin,admin,admin
+kasir,kasir,kasir
+gudang,gudang,gudang

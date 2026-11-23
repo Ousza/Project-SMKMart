@@ -1,0 +1,161 @@
+=== TRANSAKSI ===
+ID Transaksi: SMK00120261118080116
+Tanggal : 2026-11-18 08:01
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x1 = Rp7.000
+TOTAL: Rp7.000
+Dibayar: Rp10.000
+Kembalian: Rp3.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00220261118080237
+Tanggal : 2026-11-18 08:02
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x1 = Rp7.000
+TOTAL: Rp7.000
+Dibayar: Rp10.000
+Kembalian: Rp3.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00320261118080611
+Tanggal : 2026-11-18 08:06
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x5 = Rp35.000
+TOTAL: Rp35.000
+Dibayar: Rp35.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00420261118081102
+Tanggal : 2026-11-18 08:11
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x1 = Rp7.000
+TOTAL: Rp7.000
+Dibayar: Rp10.000
+Kembalian: Rp3.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00520261118082051
+Tanggal : 2026-11-18 08:20
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x3 = Rp21.000
+- [BRG-4427] Pilus x3 = Rp15.000
+TOTAL: Rp36.000
+Dibayar: Rp37.000
+Kembalian: Rp1.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00620261118130443
+Tanggal : 2026-11-18 13:04
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x2 = Rp14.000
+- [BRG-4427] Pilus x5 = Rp25.000
+TOTAL: Rp39.000
+Dibayar: Rp40.000
+Kembalian: Rp1.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00720261118130627
+Tanggal : 2026-11-18 13:06
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x5 = Rp35.000
+- [BRG-4427] Pilus x2 = Rp10.000
+TOTAL: Rp45.000
+Dibayar: Rp45.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00820261118143952
+Tanggal : 2026-11-18 14:39
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x4 = Rp28.000
+TOTAL: Rp28.000
+Dibayar: Rp30.000
+Kembalian: Rp2.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00120261119082923
+Tanggal : 2026-11-19 08:29
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x1 = Rp7.000
+TOTAL: Rp7.000
+Dibayar: Rp10.000
+Kembalian: Rp3.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00220261119083703
+Tanggal : 2026-11-19 08:37
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-2747] Oreo x1 = Rp5.000
+TOTAL: Rp5.000
+Dibayar: Rp5.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00320261119084626
+Tanggal : 2026-11-19 08:46
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- [BRG-1381] Lays x3 = Rp21.000
+- [BRG-2747] Oreo x1 = Rp5.000
+TOTAL: Rp26.000
+Dibayar: Rp26.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00120261121104820
+Tanggal : 2026-11-21 10:48
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- Lays x3 = Rp21.000
+- Oreo x2 = Rp10.000
+TOTAL: Rp31.000
+Dibayar: Rp31.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00120261122203323
+Tanggal : 2026-11-22 20:33
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- Lays x2 = Rp14.000
+TOTAL: Rp14.000
+Dibayar: Rp15.000
+Kembalian: Rp1.000
+----------------------------------------
+
