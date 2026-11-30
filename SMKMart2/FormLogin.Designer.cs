@@ -37,7 +37,7 @@
             // 
             // txtUsername
             // 
-            txtUsername.Location = new Point(69, 161);
+            txtUsername.Location = new Point(55, 161);
             txtUsername.Name = "txtUsername";
             txtUsername.PlaceholderText = "Username";
             txtUsername.Size = new Size(259, 31);
@@ -47,7 +47,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 20F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(23, 21);
+            label1.Location = new Point(8, 20);
             label1.Name = "label1";
             label1.Size = new Size(356, 54);
             label1.TabIndex = 1;
@@ -55,7 +55,7 @@
             // 
             // txtPassword
             // 
-            txtPassword.Location = new Point(69, 223);
+            txtPassword.Location = new Point(55, 223);
             txtPassword.Name = "txtPassword";
             txtPassword.PasswordChar = '*';
             txtPassword.PlaceholderText = "Password";
@@ -66,7 +66,7 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI", 8F, FontStyle.Italic, GraphicsUnit.Point, 0);
-            label2.Location = new Point(69, 122);
+            label2.Location = new Point(55, 122);
             label2.Name = "label2";
             label2.Size = new Size(259, 21);
             label2.TabIndex = 3;
@@ -75,7 +75,7 @@
             // buttonlogin
             // 
             buttonlogin.Font = new Font("Segoe UI", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
-            buttonlogin.Location = new Point(69, 278);
+            buttonlogin.Location = new Point(55, 278);
             buttonlogin.Name = "buttonlogin";
             buttonlogin.Size = new Size(259, 60);
             buttonlogin.TabIndex = 4;
@@ -87,7 +87,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(400, 350);
+            ClientSize = new Size(373, 350);
             Controls.Add(buttonlogin);
             Controls.Add(label2);
             Controls.Add(txtPassword);

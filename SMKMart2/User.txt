@@ -1,3 +1,4 @@
-﻿admin,admin,admin
+admin,admin,admin
 kasir,kasir,kasir
+gudang|gudang|Gudang
 gudang,gudang,gudang

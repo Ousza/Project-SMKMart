@@ -1,4 +1,6 @@
-BRG-1381|Lays|Makanan|68|7000
-BRG-4427|Pilus|Makanan|0|5000
-BRG-2747|Oreo|Makanan|6|5000
+BRG-4427|Pilus|Makanan|20|5000
+BRG-2747|Oreo|Makanan|10|5000
 BRG-6478|Batrai|Umum|10|5000
+BRG-5093|Baterai|Elektonik|10|5000
+BRG-4117|Pulpen Snowman|ATM|10|5000
+BRG|Tipex|ATM|5|7000

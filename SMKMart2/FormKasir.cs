@@ -419,10 +419,10 @@ namespace SMKMart2
         private void button5_Click(object sender, EventArgs e)
         {
             DialogResult konfirmasi = MessageBox.Show(
-    "Apakah Anda yakin ingin Log Out?",
-    "Konfirmasi Log Out",
-    MessageBoxButtons.YesNo,
-    MessageBoxIcon.Question
+             "Apakah Anda yakin ingin Log Out?",
+             "Konfirmasi Log Out",
+             MessageBoxButtons.YesNo,
+             MessageBoxIcon.Question
 );
 
             if (konfirmasi == DialogResult.Yes)

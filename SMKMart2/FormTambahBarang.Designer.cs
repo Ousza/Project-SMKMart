@@ -96,7 +96,6 @@
             // 
             txtid.Location = new Point(190, 80);
             txtid.Name = "txtid";
-            txtid.ReadOnly = true;
             txtid.Size = new Size(275, 31);
             txtid.TabIndex = 5;
             // 

@@ -52,7 +52,7 @@ namespace SMKMart2
 
                 if (roleAktif == "admin")
                 {
-                    FormAdmin admin = new FormAdmin(); // Ganti jika nama form adminmu berbeda
+                    FormAdmin admin = new FormAdmin(inputUser); // Ganti jika nama form adminmu berbeda
                     admin.Show();
                 }
                 else if (roleAktif == "kasir")

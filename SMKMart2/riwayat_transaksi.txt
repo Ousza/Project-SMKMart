@@ -159,3 +159,39 @@ Dibayar: Rp15.000
 Kembalian: Rp1.000
 ----------------------------------------
 
+=== TRANSAKSI ===
+ID Transaksi: SMK00120261126082245
+Tanggal : 2026-11-26 08:22
+Kasir   : kasir
+Metode  : Cash
+----------------------------------------
+- Lays x2 = Rp14.000
+TOTAL: Rp14.000
+Dibayar: Rp15.000
+Kembalian: Rp1.000
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00220261126082606
+Tanggal : 2026-11-26 08:26
+Kasir   : kasir
+Metode  : Debit (BCA - Ref: 830052)
+----------------------------------------
+- Lays x2 = Rp14.000
+TOTAL: Rp14.000
+Dibayar: Rp14.000
+Kembalian: Rp0
+----------------------------------------
+
+=== TRANSAKSI ===
+ID Transaksi: SMK00320261126082831
+Tanggal : 2026-11-26 08:28
+Kasir   : kasir
+Metode  : Debit (BCA - Ref: 894004)
+----------------------------------------
+- Lays x2 = Rp14.000
+TOTAL: Rp14.000
+Dibayar: Rp14.000
+Kembalian: Rp0
+----------------------------------------
+

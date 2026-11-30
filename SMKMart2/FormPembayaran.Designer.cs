@@ -35,15 +35,24 @@
             rbdebit = new RadioButton();
             rbqris = new RadioButton();
             label2 = new Label();
-            panel2 = new Panel();
+            pnlcash = new Panel();
+            lblkembalian = new Label();
+            txtuangcash = new TextBox();
             label3 = new Label();
+            pnlqris = new Panel();
+            label6 = new Label();
+            pnldebit = new Panel();
+            btnsimulasiedc = new Button();
             textBox1 = new TextBox();
-            label4 = new Label();
-            panel3 = new Panel();
+            lblinfodebit = new Label();
             label5 = new Label();
+            cmbbank = new ComboBox();
+            btnbatal = new Button();
+            btnbayar = new Button();
             panel1.SuspendLayout();
-            panel2.SuspendLayout();
-            panel3.SuspendLayout();
+            pnlcash.SuspendLayout();
+            pnlqris.SuspendLayout();
+            pnldebit.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
@@ -79,35 +88,38 @@
             // rbcash
             // 
             rbcash.AutoSize = true;
-            rbcash.Location = new Point(48, 185);
+            rbcash.Location = new Point(55, 185);
             rbcash.Name = "rbcash";
             rbcash.Size = new Size(75, 29);
             rbcash.TabIndex = 2;
             rbcash.TabStop = true;
             rbcash.Text = "Cash";
             rbcash.UseVisualStyleBackColor = true;
+            rbcash.CheckedChanged += rbcash_CheckedChanged;
             // 
             // rbdebit
             // 
             rbdebit.AutoSize = true;
-            rbdebit.Location = new Point(155, 185);
+            rbdebit.Location = new Point(165, 185);
             rbdebit.Name = "rbdebit";
             rbdebit.Size = new Size(80, 29);
             rbdebit.TabIndex = 3;
             rbdebit.TabStop = true;
             rbdebit.Text = "Debit";
             rbdebit.UseVisualStyleBackColor = true;
+            rbdebit.CheckedChanged += rbdebit_CheckedChanged;
             // 
             // rbqris
             // 
             rbqris.AutoSize = true;
-            rbqris.Location = new Point(270, 185);
+            rbqris.Location = new Point(280, 185);
             rbqris.Name = "rbqris";
             rbqris.Size = new Size(69, 29);
             rbqris.TabIndex = 4;
             rbqris.TabStop = true;
             rbqris.Text = "Qris";
             rbqris.UseVisualStyleBackColor = true;
+            rbqris.CheckedChanged += rbqris_CheckedChanged;
             // 
             // label2
             // 
@@ -119,16 +131,34 @@
             label2.TabIndex = 5;
             label2.Text = "Metode Tunai";
             // 
-            // panel2
+            // pnlcash
             // 
-            panel2.Controls.Add(panel3);
-            panel2.Controls.Add(label4);
-            panel2.Controls.Add(textBox1);
-            panel2.Controls.Add(label3);
-            panel2.Location = new Point(14, 213);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(370, 210);
-            panel2.TabIndex = 6;
+            pnlcash.Controls.Add(lblkembalian);
+            pnlcash.Controls.Add(txtuangcash);
+            pnlcash.Controls.Add(label3);
+            pnlcash.Location = new Point(15, 215);
+            pnlcash.Name = "pnlcash";
+            pnlcash.Size = new Size(370, 210);
+            pnlcash.TabIndex = 6;
+            // 
+            // lblkembalian
+            // 
+            lblkembalian.AutoSize = true;
+            lblkembalian.Font = new Font("Segoe UI", 14F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblkembalian.Location = new Point(18, 124);
+            lblkembalian.Name = "lblkembalian";
+            lblkembalian.Size = new Size(160, 38);
+            lblkembalian.TabIndex = 2;
+            lblkembalian.Text = "Kembalian :";
+            // 
+            // txtuangcash
+            // 
+            txtuangcash.Font = new Font("Segoe UI", 12F);
+            txtuangcash.Location = new Point(18, 62);
+            txtuangcash.Multiline = true;
+            txtuangcash.Name = "txtuangcash";
+            txtuangcash.Size = new Size(332, 45);
+            txtuangcash.TabIndex = 1;
             // 
             // label3
             // 
@@ -140,48 +170,112 @@
             label3.TabIndex = 0;
             label3.Text = "Masukkan Uang Tunai (Rp):";
             // 
+            // pnlqris
+            // 
+            pnlqris.Controls.Add(label6);
+            pnlqris.Location = new Point(15, 215);
+            pnlqris.Name = "pnlqris";
+            pnlqris.Size = new Size(370, 210);
+            pnlqris.TabIndex = 8;
+            pnlqris.Visible = false;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Segoe UI", 12F);
+            label6.Location = new Point(80, 170);
+            label6.Name = "label6";
+            label6.Size = new Size(205, 32);
+            label6.TabIndex = 0;
+            label6.Text = " Scan QRIS di atas";
+            // 
+            // pnldebit
+            // 
+            pnldebit.Controls.Add(btnsimulasiedc);
+            pnldebit.Controls.Add(textBox1);
+            pnldebit.Controls.Add(lblinfodebit);
+            pnldebit.Controls.Add(label5);
+            pnldebit.Controls.Add(cmbbank);
+            pnldebit.Location = new Point(15, 216);
+            pnldebit.Name = "pnldebit";
+            pnldebit.Size = new Size(370, 210);
+            pnldebit.TabIndex = 7;
+            pnldebit.Visible = false;
+            // 
+            // btnsimulasiedc
+            // 
+            btnsimulasiedc.FlatStyle = FlatStyle.System;
+            btnsimulasiedc.Font = new Font("Segoe UI", 9F);
+            btnsimulasiedc.Location = new Point(235, 148);
+            btnsimulasiedc.Name = "btnsimulasiedc";
+            btnsimulasiedc.Size = new Size(115, 33);
+            btnsimulasiedc.TabIndex = 5;
+            btnsimulasiedc.Text = "Simulasi EDC";
+            btnsimulasiedc.UseVisualStyleBackColor = true;
+            // 
             // textBox1
             // 
-            textBox1.Location = new Point(18, 62);
-            textBox1.Multiline = true;
+            textBox1.Location = new Point(35, 150);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(332, 45);
-            textBox1.TabIndex = 1;
+            textBox1.Size = new Size(195, 31);
+            textBox1.TabIndex = 4;
             // 
-            // label4
+            // lblinfodebit
             // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 14F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label4.Location = new Point(18, 124);
-            label4.Name = "label4";
-            label4.Size = new Size(160, 38);
-            label4.TabIndex = 2;
-            label4.Text = "Kembalian :";
-            // 
-            // panel3
-            // 
-            panel3.Controls.Add(label5);
-            panel3.Location = new Point(12, 8);
-            panel3.Name = "panel3";
-            panel3.Size = new Size(370, 210);
-            panel3.TabIndex = 7;
-            panel3.Visible = false;
+            lblinfodebit.AutoSize = true;
+            lblinfodebit.Font = new Font("Segoe UI", 10F);
+            lblinfodebit.Location = new Point(35, 105);
+            lblinfodebit.Name = "lblinfodebit";
+            lblinfodebit.Size = new Size(225, 28);
+            lblinfodebit.TabIndex = 3;
+            lblinfodebit.Text = "No Referensi / Approval:";
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(22, 154);
+            label5.Font = new Font("Segoe UI", 10F);
+            label5.Location = new Point(35, 25);
             label5.Name = "label5";
-            label5.Size = new Size(221, 25);
-            label5.TabIndex = 0;
-            label5.Text = " Scan QRIS di atas sebesar";
+            label5.Size = new Size(159, 28);
+            label5.TabIndex = 1;
+            label5.Text = " Pilih Bank / EDC:";
+            // 
+            // cmbbank
+            // 
+            cmbbank.FormattingEnabled = true;
+            cmbbank.Location = new Point(35, 62);
+            cmbbank.Name = "cmbbank";
+            cmbbank.Size = new Size(302, 33);
+            cmbbank.TabIndex = 0;
+            // 
+            // btnbatal
+            // 
+            btnbatal.Location = new Point(150, 440);
+            btnbatal.Name = "btnbatal";
+            btnbatal.Size = new Size(112, 34);
+            btnbatal.TabIndex = 7;
+            btnbatal.Text = "Batal";
+            btnbatal.UseVisualStyleBackColor = true;
+            // 
+            // btnbayar
+            // 
+            btnbayar.Location = new Point(270, 440);
+            btnbayar.Name = "btnbayar";
+            btnbayar.Size = new Size(112, 34);
+            btnbayar.TabIndex = 8;
+            btnbayar.Text = "Bayar";
+            btnbayar.UseVisualStyleBackColor = true;
             // 
             // FormPembayaran
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(398, 484);
-            Controls.Add(panel2);
+            Controls.Add(pnlqris);
+            Controls.Add(pnldebit);
+            Controls.Add(pnlcash);
+            Controls.Add(btnbayar);
+            Controls.Add(btnbatal);
             Controls.Add(label2);
             Controls.Add(rbqris);
             Controls.Add(rbdebit);
@@ -195,10 +289,12 @@
             Text = "Pembayaran";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
-            panel2.ResumeLayout(false);
-            panel2.PerformLayout();
-            panel3.ResumeLayout(false);
-            panel3.PerformLayout();
+            pnlcash.ResumeLayout(false);
+            pnlcash.PerformLayout();
+            pnlqris.ResumeLayout(false);
+            pnlqris.PerformLayout();
+            pnldebit.ResumeLayout(false);
+            pnldebit.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -212,11 +308,19 @@
         private RadioButton rbdebit;
         private RadioButton rbqris;
         private Label label2;
-        private Panel panel2;
+        private Panel pnlcash;
         private Label label3;
-        private Label label4;
+        private Label lblkembalian;
+        private TextBox txtuangcash;
+        private Panel pnldebit;
+        private Panel pnlqris;
+        private Label label6;
+        private Button btnbatal;
+        private Button btnbayar;
+        private ComboBox cmbbank;
+        private Button btnsimulasiedc;
         private TextBox textBox1;
-        private Panel panel3;
+        private Label lblinfodebit;
         private Label label5;
     }
 }

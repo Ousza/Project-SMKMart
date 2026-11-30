@@ -38,10 +38,10 @@
             label1 = new Label();
             button1 = new Button();
             panel2 = new Panel();
-            textBox1 = new TextBox();
+            txtcari = new TextBox();
             dataGridView1 = new DataGridView();
             label2 = new Label();
-            button2 = new Button();
+            btnhapusbarang = new Button();
             button3 = new Button();
             button6 = new Button();
             panel1.SuspendLayout();
@@ -133,7 +133,7 @@
             // panel2
             // 
             panel2.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            panel2.Controls.Add(textBox1);
+            panel2.Controls.Add(txtcari);
             panel2.Controls.Add(dataGridView1);
             panel2.Controls.Add(label2);
             panel2.Location = new Point(166, 116);
@@ -141,13 +141,14 @@
             panel2.Size = new Size(900, 441);
             panel2.TabIndex = 29;
             // 
-            // textBox1
+            // txtcari
             // 
-            textBox1.Location = new Point(166, 3);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Scan Barcode/Cari Barang";
-            textBox1.Size = new Size(241, 31);
-            textBox1.TabIndex = 14;
+            txtcari.Location = new Point(166, 3);
+            txtcari.Name = "txtcari";
+            txtcari.PlaceholderText = "Scan Barcode/Cari Barang";
+            txtcari.Size = new Size(241, 31);
+            txtcari.TabIndex = 14;
+            txtcari.TextChanged += textBox1_TextChanged;
             // 
             // dataGridView1
             // 
@@ -170,15 +171,16 @@
             label2.TabIndex = 13;
             label2.Text = "Daftar Barang";
             // 
-            // button2
+            // btnhapusbarang
             // 
-            button2.Font = new Font("Segoe UI", 8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button2.Location = new Point(12, 222);
-            button2.Name = "button2";
-            button2.Size = new Size(148, 47);
-            button2.TabIndex = 30;
-            button2.Text = "Hapus Barang";
-            button2.UseVisualStyleBackColor = true;
+            btnhapusbarang.Font = new Font("Segoe UI", 8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnhapusbarang.Location = new Point(12, 222);
+            btnhapusbarang.Name = "btnhapusbarang";
+            btnhapusbarang.Size = new Size(148, 47);
+            btnhapusbarang.TabIndex = 30;
+            btnhapusbarang.Text = "Hapus Barang";
+            btnhapusbarang.UseVisualStyleBackColor = true;
+            btnhapusbarang.Click += button2_Click;
             // 
             // button3
             // 
@@ -189,6 +191,7 @@
             button3.TabIndex = 31;
             button3.Text = "Riwayat Barang";
             button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
             // 
             // button6
             // 
@@ -199,6 +202,7 @@
             button6.TabIndex = 32;
             button6.Text = "Restock";
             button6.UseVisualStyleBackColor = true;
+            button6.Click += button6_Click;
             // 
             // FormGudang
             // 
@@ -207,7 +211,7 @@
             ClientSize = new Size(1078, 564);
             Controls.Add(button6);
             Controls.Add(button3);
-            Controls.Add(button2);
+            Controls.Add(btnhapusbarang);
             Controls.Add(panel2);
             Controls.Add(panel1);
             Controls.Add(button5);
@@ -236,10 +240,10 @@
         private Label label1;
         private Button button1;
         private Panel panel2;
-        private TextBox textBox1;
+        private TextBox txtcari;
         private DataGridView dataGridView1;
         private Label label2;
-        private Button button2;
+        private Button btnhapusbarang;
         private Button button3;
         private Button button6;
     }
